@@ -1,0 +1,85 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Ustron_ASC_Ewangelickie_sluby_1859_1896",
+ "url": "https://www.dropbox.com/scl/fo/k173pxqugzdn67q2hznp3/AJ1FSx_vOVcRYd2Md3dk-Qg/Ustron_ASC_Ewangelickie_sluby_1859_1896?rlkey=jzwyfp0kubbk2sc7mjs8iyivx",
+ "signature": "ASC Ustroń ev. śluby 1859–1896 (duplikát)",
+ "parish": "Ustroń (ev. a. v.)",
+ "district": "powiat cieszyński (PL)",
+ "places": [
+  "Ustroń",
+  "Lipowiec",
+  "Nierodzim",
+  "Hermanice",
+  "Polana",
+  "Brenna",
+  "Górki",
+  "Cisownica",
+  "Goleszów",
+  "Kozakowice"
+ ],
+ "records": {
+  "O": "1859–1896"
+ },
+ "scans": 160,
+ "order": "chronological",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 2,
+   "type": "O",
+   "year": 1859,
+   "months": "I–II",
+   "page": "fol. 1",
+   "note": "začátek knihy",
+   "by": "mboron"
+  },
+  {
+   "scan": 20,
+   "type": "O",
+   "year": 1862,
+   "months": "IX–X",
+   "page": "fol. 18",
+   "by": "mboron"
+  },
+  {
+   "scan": 25,
+   "type": "O",
+   "year": 1863,
+   "months": "IV–VI",
+   "page": "fol. 23",
+   "by": "mboron"
+  },
+  {
+   "scan": 105,
+   "type": "O",
+   "year": 1878,
+   "months": "X–XI",
+   "page": "103",
+   "by": "mboron"
+  },
+  {
+   "scan": 127,
+   "type": "O",
+   "year": 1883,
+   "months": "IX–X",
+   "page": "125",
+   "by": "mboron"
+  },
+  {
+   "scan": 130,
+   "type": "O",
+   "year": 1884,
+   "months": "I–VIII",
+   "page": "128",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

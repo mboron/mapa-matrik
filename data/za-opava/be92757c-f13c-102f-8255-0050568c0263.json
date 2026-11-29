@@ -1,0 +1,117 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be92757c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be92757c-f13c-102f-8255-0050568c0263",
+ "signature": "VB VI 10",
+ "parish": "Holice",
+ "district": "Olomouc",
+ "places": [
+  "Holice",
+  "Hodolany",
+  "Nový Svět",
+  "Rolsberk"
+ ],
+ "place_codes": {
+  "Holice": 41220,
+  "Hodolany": 110876,
+  "Nový Svět": 110922
+ },
+ "records": {
+  "Z": "1794–1841"
+ },
+ "scans": 97,
+ "order": "by_village",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 2,
+   "type": "Z",
+   "year": 1794,
+   "year_to": 1795,
+   "page": "1–2",
+   "place": "Holice",
+   "note": "začátek oddílu",
+   "by": "mboron"
+  },
+  {
+   "scan": 14,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "page": "26–27",
+   "place": "Holice",
+   "by": "mboron"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1808,
+   "page": "38–39",
+   "place": "Holice",
+   "by": "mboron"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1810,
+   "page": "56–57",
+   "place": "Holice",
+   "by": "mboron"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1811,
+   "page": "58–59",
+   "place": "Holice",
+   "note": "vizitace 1811",
+   "by": "mboron"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1811,
+   "page": "60",
+   "place": "Holice",
+   "note": "konec oddílu Holice (pokračuje VB VI 3); vpravo str. 61 začátek oddílu Hodolany 1794",
+   "by": "mboron"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1796,
+   "year_to": 1797,
+   "page": "4–5",
+   "place": "Hodolany",
+   "by": "mboron"
+  },
+  {
+   "scan": 47,
+   "type": "Z",
+   "year": 1810,
+   "year_to": 1811,
+   "page": "32–33",
+   "place": "Hodolany",
+   "by": "mboron"
+  },
+  {
+   "scan": 48,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1813,
+   "page": "36–37",
+   "place": "Hodolany",
+   "note": "rok 1813 uzavřen 28. 10.",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-17"
+  }
+ ]
+}

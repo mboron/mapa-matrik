@@ -1,0 +1,56 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c784-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c784-f13c-102f-8255-0050568c0263",
+ "signature": "Fr III 7",
+ "parish": "Bruzovice (řkat.)",
+ "district": "Frýdek-Místek",
+ "records": {
+  "iO": "1784–1894"
+ },
+ "places": [
+  "Bruzovice",
+  "Kaňovice",
+  "Nové Dvory",
+  "Pazderna",
+  "Sedliště",
+  "Žermanice"
+ ],
+ "place_codes": {
+  "Bruzovice": 13391,
+  "Kaňovice": 63053,
+  "Pazderna": 118605,
+  "Sedliště": 146986,
+  "Žermanice": 196517
+ },
+ "scans": 55,
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 13,
+   "type": "iO",
+   "year": 1828,
+   "year_to": 1894,
+   "letters": "G",
+   "note": "abecedně za celou farnost, uvnitř písmene podle folia",
+   "by": "mboron"
+  },
+  {
+   "scan": 26,
+   "type": "iO",
+   "year": 1784,
+   "page": "45",
+   "letters": "M",
+   "note": "začátek písmene M (levá strana prázdná)",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-27"
+  }
+ ]
+}

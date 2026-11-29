@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Ustron_ASC_Ewangelickie_chrzty_1869_1878",
+ "url": "https://www.dropbox.com/scl/fo/k173pxqugzdn67q2hznp3/AFdY__IpZILRjMdkjXStQjc/Ustron_ASC_Ewangelickie_chrzty_1869_1878?rlkey=jzwyfp0kubbk2sc7mjs8iyivx",
+ "signature": "ASC Ustroń ev. chrzty 1869–1878 (duplikát)",
+ "parish": "Ustroń (ev. a. v.)",
+ "district": "powiat cieszyński (PL)",
+ "places": [
+  "Ustroń",
+  "Lipowiec",
+  "Nierodzim",
+  "Hermanice",
+  "Brenna",
+  "Cisownica"
+ ],
+ "records": {
+  "N": "1869–1878"
+ },
+ "scans": 180,
+ "order": "chronological",
+ "language": "polština",
+ "points": [
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1869,
+   "months": "V",
+   "page": "fol. 11",
+   "by": "mboron"
+  },
+  {
+   "scan": 73,
+   "type": "N",
+   "year": 1871,
+   "months": "XI",
+   "page": "fol. 72",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

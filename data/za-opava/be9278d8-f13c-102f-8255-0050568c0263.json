@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be9278d8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be9278d8-f13c-102f-8255-0050568c0263",
+ "signature": "VB VI 3",
+ "parish": "Holice",
+ "district": "Olomouc",
+ "places": [
+  "Holice",
+  "Hodolany",
+  "Nový Svět"
+ ],
+ "place_codes": {
+  "Holice": 41220,
+  "Hodolany": 110876,
+  "Nový Svět": 110922
+ },
+ "records": {
+  "N": "1810–1834",
+  "Z": "1811–1838",
+  "O": "1823–1860"
+ },
+ "scans": 193,
+ "order": "by_village",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 146,
+   "type": "Z",
+   "year": 1813,
+   "page": "290–291 (oddíl 6–7)",
+   "place": "Holice",
+   "note": "pravá strana 11. 9. – 23. 12. 1813",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-17"
+  }
+ ]
+}

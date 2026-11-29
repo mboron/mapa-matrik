@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Goleszow_rk_Sluby_1785-1909",
+ "url": "https://www.dropbox.com/scl/fo/e7n8j1115m0o6jzkrfg0p/AGixzg_2PozWTkWUc6cjtSU?rlkey=0q9ficga85eijvcial3ggkvq0",
+ "signature": "14/461/0/1 (ASC Goleszów rzkat. śluby 1785–1909)",
+ "parish": "Goleszów (řkat.)",
+ "district": "powiat cieszyński (PL)",
+ "places": [
+  "Goleszów",
+  "Godziszów",
+  "Kozakowice",
+  "Bażanowice",
+  "Cisownica"
+ ],
+ "records": {
+  "O": "1785–1909"
+ },
+ "scans": 210,
+ "order": "by_village",
+ "language": "němčina, latina",
+ "points": [
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1839,
+   "year_to": 1840,
+   "months": "XI 1839 – XII 1840",
+   "page": "fol. 88–89",
+   "place": "Goleszów",
+   "note": "do 1849 i luteráni; číslo v rejstříku = folio oddílu",
+   "by": "mboron"
+  },
+  {
+   "scan": 55,
+   "type": "O",
+   "year": 1853,
+   "year_to": 1858,
+   "page": "fol. 106–107",
+   "place": "Goleszów",
+   "by": "mboron"
+  },
+  {
+   "scan": 90,
+   "type": "O",
+   "year": 1857,
+   "year_to": 1862,
+   "page": "fol. 34–35 (tužkou 160–161)",
+   "place": "Godziszów",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

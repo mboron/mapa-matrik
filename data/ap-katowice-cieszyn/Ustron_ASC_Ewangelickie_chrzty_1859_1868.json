@@ -1,0 +1,84 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Ustron_ASC_Ewangelickie_chrzty_1859_1868",
+ "url": "https://www.dropbox.com/scl/fo/k173pxqugzdn67q2hznp3/ABg9eZG5RDK-OG4y2n_4SYA/Ustron_ASC_Ewangelickie_chrzty_1859_1868?rlkey=jzwyfp0kubbk2sc7mjs8iyivx",
+ "signature": "ASC Ustroń ev. chrzty 1859–1868 (duplikát)",
+ "parish": "Ustroń (ev. a. v.)",
+ "district": "powiat cieszyński (PL)",
+ "places": [
+  "Ustroń",
+  "Lipowiec",
+  "Nierodzim",
+  "Hermanice",
+  "Brenna",
+  "Górki",
+  "Zeislowitz (Cisownica)",
+  "Bładnice"
+ ],
+ "records": {
+  "N": "1859–1868"
+ },
+ "scans": 280,
+ "order": "chronological",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 82,
+   "type": "N",
+   "year": 1861,
+   "months": "IX–X",
+   "page": "fol. 81",
+   "by": "mboron"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1863,
+   "months": "VII",
+   "page": "fol. 131",
+   "note": "asi 30 snímků na rok",
+   "by": "mboron"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1863,
+   "months": "VII–VIII",
+   "page": "fol. 133",
+   "by": "mboron"
+  },
+  {
+   "scan": 202,
+   "type": "N",
+   "year": 1866,
+   "months": "I",
+   "note": "začátek roku 1866 (č. 1); 1865 končí sn. 201 č. 177",
+   "by": "mboron"
+  },
+  {
+   "scan": 231,
+   "type": "N",
+   "year": 1867,
+   "months": "I",
+   "page": "fol. 200",
+   "note": "začátek roku 1867; 1866 končí sn. 230 č. 188",
+   "by": "mboron"
+  },
+  {
+   "scan": 254,
+   "type": "N",
+   "year": 1868,
+   "months": "I",
+   "note": "začátek roku 1868; 1867 končí sn. 253 č. 164; 1868 končí sn. 278 č. 171",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

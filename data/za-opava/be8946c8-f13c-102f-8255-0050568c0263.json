@@ -97,11 +97,58 @@
    "by": "mboron"
   },
   {
+   "scan": 77,
+   "type": "N",
+   "year": 1842,
+   "months": "X–XI",
+   "page": "152–153",
+   "place": "Těrlicko",
+   "by": "mboron"
+  },
+  {
+   "scan": 78,
+   "type": "N",
+   "year": 1842,
+   "year_to": 1843,
+   "months": "XI–I",
+   "page": "154–155",
+   "place": "Těrlicko",
+   "by": "mboron"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1850,
+   "year_to": 1851,
+   "months": "X–III",
+   "page": "210–211",
+   "place": "Těrlicko",
+   "by": "mboron"
+  },
+  {
    "scan": 165,
    "type": "N",
    "year": 1834,
    "year_to": 1835,
    "page": "328–329",
+   "place": "Stanislavice",
+   "by": "mboron"
+  },
+  {
+   "scan": 175,
+   "type": "N",
+   "year": 1842,
+   "months": "VII–XII",
+   "page": "348–349",
+   "place": "Stanislavice",
+   "by": "mboron"
+  },
+  {
+   "scan": 183,
+   "type": "N",
+   "year": 1848,
+   "year_to": 1849,
+   "page": "364–365",
    "place": "Stanislavice",
    "by": "mboron"
   },
@@ -170,6 +217,10 @@
   {
    "by": "mboron",
    "date": "2026-11-17"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-11-24"
   }
  ]
 }

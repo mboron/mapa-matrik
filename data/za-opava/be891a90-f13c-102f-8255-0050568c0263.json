@@ -1,0 +1,122 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be891a90-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be891a90-f13c-102f-8255-0050568c0263",
+ "signature": "Ka I 1",
+ "parish": "Dolní Bludovice (řkat.)",
+ "records": {
+  "N": "1727–1782"
+ },
+ "places": [
+  "Dolní Bludovice",
+  "Dolní Datyně",
+  "Horní Bludovice",
+  "Horní Suchá",
+  "Prostřední Bludovice",
+  "Šumbark",
+  "Životice"
+ ],
+ "place_codes": {
+  "Dolní Datyně": 28908,
+  "Horní Bludovice": 42404,
+  "Horní Suchá": 44407,
+  "Prostřední Bludovice": 42412,
+  "Šumbark": 37737,
+  "Životice": 37681
+ },
+ "order": "chronological",
+ "scans": 236,
+ "language": "latina",
+ "points": [
+  {
+   "scan": 141,
+   "type": "N",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "XI–II",
+   "page": "277–278",
+   "by": "mboron"
+  },
+  {
+   "scan": 143,
+   "type": "N",
+   "year": 1760,
+   "months": "V–VII",
+   "page": "281–282",
+   "by": "mboron"
+  },
+  {
+   "scan": 145,
+   "type": "N",
+   "year": 1760,
+   "months": "IX–XI",
+   "page": "285–286",
+   "by": "mboron"
+  },
+  {
+   "scan": 147,
+   "type": "N",
+   "year": 1761,
+   "months": "I–IV",
+   "page": "289–290",
+   "by": "mboron"
+  },
+  {
+   "scan": 149,
+   "type": "N",
+   "year": 1761,
+   "months": "VIII–X",
+   "page": "293–294",
+   "by": "mboron"
+  },
+  {
+   "scan": 152,
+   "type": "N",
+   "year": 1762,
+   "months": "III–VI",
+   "page": "299–300",
+   "by": "mboron"
+  },
+  {
+   "scan": 155,
+   "type": "N",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "X–I",
+   "page": "305–306",
+   "by": "mboron"
+  },
+  {
+   "scan": 163,
+   "type": "N",
+   "year": 1764,
+   "months": "XI",
+   "page": "321",
+   "by": "mboron"
+  },
+  {
+   "scan": 171,
+   "type": "N",
+   "year": 1766,
+   "months": "VIII",
+   "by": "mboron"
+  },
+  {
+   "scan": 173,
+   "type": "N",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "XI–I",
+   "page": "340–341",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-23"
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Ustron_ASC_Ewangelickie_zgony_1859_1897",
+ "url": "https://www.dropbox.com/scl/fo/k173pxqugzdn67q2hznp3/ADCJOsDHPePtBqgdT2RDrrc/Ustron_ASC_Ewangelickie_zgony_1859_1897?rlkey=jzwyfp0kubbk2sc7mjs8iyivx",
+ "signature": "ASC Ustroń ev. zgony 1859–1897 (duplikát)",
+ "parish": "Ustroń (ev. a. v.)",
+ "district": "powiat cieszyński (PL)",
+ "places": [
+  "Ustroń",
+  "Lipowiec",
+  "Nierodzim",
+  "Hermanice",
+  "Brenna",
+  "Cisownica",
+  "Górki",
+  "Bladnice"
+ ],
+ "records": {
+  "Z": "1859–1897"
+ },
+ "scans": 231,
+ "order": "chronological",
+ "language": "němčina, polština",
+ "points": [
+  {
+   "scan": 82,
+   "type": "Z",
+   "year": 1872,
+   "months": "XII",
+   "note": "od 1873 polsky",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

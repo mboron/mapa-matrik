@@ -1,0 +1,92 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be891d7e-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be891d7e-f13c-102f-8255-0050568c0263",
+ "signature": "Ka I 7",
+ "parish": "Dolní Bludovice (řkat.)",
+ "records": {
+  "O": "1784–1835"
+ },
+ "scans": 103,
+ "order": "by_village",
+ "places": [
+  "Dolní Bludovice",
+  "Prostřední Bludovice",
+  "Horní Bludovice"
+ ],
+ "place_codes": {
+  "Prostřední Bludovice": 42412,
+  "Horní Bludovice": 42404
+ },
+ "district": "Karviná",
+ "language": "latina",
+ "points": [
+  {
+   "scan": 27,
+   "type": "O",
+   "year": 1806,
+   "months": "II–VI",
+   "place": "Dolní Bludovice",
+   "note": "oddíl Bludovice (Dolní, Prostřední, Horní dohromady)",
+   "by": "mboron"
+  },
+  {
+   "scan": 28,
+   "type": "O",
+   "year": 1806,
+   "months": "VI–XII",
+   "place": "Dolní Bludovice",
+   "note": "vizitace 30. 11. 1806",
+   "by": "mboron"
+  },
+  {
+   "scan": 29,
+   "type": "O",
+   "year": 1807,
+   "months": "I–VII",
+   "place": "Dolní Bludovice",
+   "note": "vizitace 15. 9. 1807",
+   "by": "mboron"
+  },
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1807,
+   "months": "IX–XI",
+   "place": "Dolní Bludovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 31,
+   "type": "O",
+   "year": 1808,
+   "months": "I–XI",
+   "place": "Dolní Bludovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 60,
+   "type": "O",
+   "year": 1832,
+   "place": "Dolní Bludovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 74,
+   "type": "O",
+   "year": 1826,
+   "year_to": 1830,
+   "place": "Šumbark",
+   "note": "oddíl Šumbark (?)",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-26"
+  }
+ ]
+}

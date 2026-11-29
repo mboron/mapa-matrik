@@ -1,0 +1,91 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ae7a8-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ae7a8-f13c-102f-8255-0050568c0263",
+ "signature": "ET II 8",
+ "parish": "Bystřice (evangelická a. v.)",
+ "records": {
+  "O": "1844–1858",
+  "iO": "1844–1858"
+ },
+ "places": [
+  "Bystřice",
+  "Hrádek",
+  "Karpentná",
+  "Konská",
+  "Košařiska",
+  "Líštná",
+  "Lyžbice",
+  "Milíkov",
+  "Návsí",
+  "Nebory",
+  "Nýdek",
+  "Oldřichovice",
+  "Tyra",
+  "Vendryně",
+  "Wisła"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Hrádek": 47350,
+  "Karpentná": 63819,
+  "Konská": 171018,
+  "Košařiska": 70700,
+  "Lyžbice": 413267,
+  "Milíkov": 94943,
+  "Návsí": 56341,
+  "Nebory": 101796,
+  "Nýdek": 108189,
+  "Oldřichovice": 110035,
+  "Tyra": 172448,
+  "Vendryně": 180017
+ },
+ "scans": 79,
+ "order": "chronological",
+ "language": "němčina",
+ "district": "Frýdek-Místek",
+ "points": [
+  {
+   "scan": 42,
+   "type": "O",
+   "year": 1855,
+   "year_to": 1856,
+   "months": "XI–II",
+   "page": "81–82",
+   "by": "mboron"
+  },
+  {
+   "scan": 46,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1857,
+   "months": "XI–II",
+   "page": "89–90",
+   "by": "mboron"
+  },
+  {
+   "scan": 77,
+   "type": "iO",
+   "year": 1844,
+   "year_to": 1858,
+   "letters": "R–S",
+   "by": "mboron"
+  },
+  {
+   "scan": 79,
+   "type": "iO",
+   "year": 1844,
+   "year_to": 1858,
+   "letters": "T–W",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

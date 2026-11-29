@@ -1,0 +1,530 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c536-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c536-f13c-102f-8255-0050568c0263",
+ "signature": "Fr III 3",
+ "parish": "Bruzovice (řkat.)",
+ "district": "Frýdek-Místek",
+ "records": {
+  "N": "1739–1791"
+ },
+ "places": [
+  "Bruzovice",
+  "Kaňovice",
+  "Nové Dvory",
+  "Pazderna",
+  "Sedliště",
+  "Žermanice"
+ ],
+ "place_codes": {
+  "Bruzovice": 13391,
+  "Kaňovice": 63053,
+  "Pazderna": 118605,
+  "Sedliště": 146986,
+  "Žermanice": 196517
+ },
+ "order": "mixed",
+ "scans": 169,
+ "language": "latina, němčina",
+ "points": [
+  {
+   "scan": 2,
+   "type": "N",
+   "year": 1739,
+   "months": "I–IV",
+   "page": "1",
+   "note": "začátek knihy, jen pravá strana; chronologicky za celou farnost, tabulka",
+   "by": "mboron"
+  },
+  {
+   "scan": 3,
+   "type": "N",
+   "year": 1739,
+   "months": "IV–XII",
+   "page": "2–3",
+   "by": "mboron"
+  },
+  {
+   "scan": 4,
+   "type": "N",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "XII 1739 – VIII 1740",
+   "page": "fol. 4–5",
+   "by": "mboron"
+  },
+  {
+   "scan": 5,
+   "type": "N",
+   "year": 1740,
+   "year_to": 1741,
+   "months": "VIII 1740 – III 1741",
+   "page": "6–7",
+   "note": "vizitace 3. 11. 1740",
+   "by": "mboron"
+  },
+  {
+   "scan": 6,
+   "type": "N",
+   "year": 1741,
+   "months": "III–XII",
+   "page": "8–9",
+   "by": "mboron"
+  },
+  {
+   "scan": 7,
+   "type": "N",
+   "year": 1742,
+   "months": "I–VI",
+   "page": "10–11",
+   "by": "mboron"
+  },
+  {
+   "scan": 8,
+   "type": "N",
+   "year": 1742,
+   "months": "VI–XII",
+   "page": "12–13",
+   "note": "vizitace 11. 11. 1742",
+   "by": "mboron"
+  },
+  {
+   "scan": 9,
+   "type": "N",
+   "year": 1742,
+   "year_to": 1743,
+   "months": "XII 1742 – VI 1743",
+   "page": "14–15",
+   "by": "mboron"
+  },
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1743,
+   "year_to": 1744,
+   "months": "VI 1743 – I 1744",
+   "page": "16–17",
+   "note": "chronologicky za celou farnost, tabulka; vizitace 20. 11. 1743",
+   "by": "mboron"
+  },
+  {
+   "scan": 11,
+   "type": "N",
+   "year": 1744,
+   "months": "I–IX",
+   "page": "18–19",
+   "by": "mboron"
+  },
+  {
+   "scan": 12,
+   "type": "N",
+   "year": 1744,
+   "year_to": 1745,
+   "months": "IX 1744 – II 1745",
+   "page": "20–21",
+   "note": "vizitace 9. 12. 1744",
+   "by": "mboron"
+  },
+  {
+   "scan": 13,
+   "type": "N",
+   "year": 1745,
+   "months": "III–XII",
+   "page": "22–23",
+   "note": "vizitace 6. 12. 1745",
+   "by": "mboron"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1745,
+   "year_to": 1746,
+   "months": "XII 1745 – IX 1746",
+   "page": "24–25",
+   "by": "mboron"
+  },
+  {
+   "scan": 15,
+   "type": "N",
+   "year": 1746,
+   "year_to": 1747,
+   "months": "IX 1746 – IV 1747",
+   "page": "26–27",
+   "note": "vizitace 18. 11. 1746",
+   "by": "mboron"
+  },
+  {
+   "scan": 16,
+   "type": "N",
+   "year": 1747,
+   "months": "IV–XII",
+   "page": "28–29",
+   "note": "vizitace 17. 12. 1747",
+   "by": "mboron"
+  },
+  {
+   "scan": 17,
+   "type": "N",
+   "year": 1747,
+   "year_to": 1748,
+   "months": "XII 1747 – X 1748",
+   "page": "30–31",
+   "by": "mboron"
+  },
+  {
+   "scan": 18,
+   "type": "N",
+   "year": 1748,
+   "year_to": 1749,
+   "months": "X 1748 – IV 1749",
+   "page": "32–33",
+   "note": "vizitace 10. 12. 1748",
+   "by": "mboron"
+  },
+  {
+   "scan": 19,
+   "type": "N",
+   "year": 1749,
+   "year_to": 1750,
+   "months": "IV 1749 – I 1750",
+   "page": "34–35",
+   "by": "mboron"
+  },
+  {
+   "scan": 20,
+   "type": "N",
+   "year": 1750,
+   "months": "II–VIII",
+   "page": "36–37",
+   "by": "mboron"
+  },
+  {
+   "scan": 21,
+   "type": "N",
+   "year": 1750,
+   "year_to": 1751,
+   "months": "IX 1750 – VIII 1751",
+   "page": "38–39",
+   "by": "mboron"
+  },
+  {
+   "scan": 22,
+   "type": "N",
+   "year": 1751,
+   "year_to": 1752,
+   "months": "VIII 1751 – III 1752",
+   "page": "40–41",
+   "by": "mboron"
+  },
+  {
+   "scan": 23,
+   "type": "N",
+   "year": 1752,
+   "months": "IV–XI",
+   "page": "42–43",
+   "note": "vizitace 8. 11. 1752",
+   "by": "mboron"
+  },
+  {
+   "scan": 24,
+   "type": "N",
+   "year": 1752,
+   "year_to": 1753,
+   "months": "XI 1752 – VIII 1753",
+   "page": "44–45",
+   "by": "mboron"
+  },
+  {
+   "scan": 25,
+   "type": "N",
+   "year": 1753,
+   "months": "VIII–XII",
+   "page": "46–47",
+   "note": "vizitace 13. 11. 1753",
+   "by": "mboron"
+  },
+  {
+   "scan": 26,
+   "type": "N",
+   "year": 1754,
+   "months": "I–III",
+   "page": "48–49",
+   "by": "mboron"
+  },
+  {
+   "scan": 27,
+   "type": "N",
+   "year": 1754,
+   "months": "III–VII",
+   "page": "50–51",
+   "by": "mboron"
+  },
+  {
+   "scan": 28,
+   "type": "N",
+   "year": 1754,
+   "months": "VII–XI",
+   "page": "52–53",
+   "note": "vizitace 13. 11. 1754",
+   "by": "mboron"
+  },
+  {
+   "scan": 29,
+   "type": "N",
+   "year": 1754,
+   "year_to": 1755,
+   "months": "XI 1754 – IV 1755",
+   "page": "54–55",
+   "by": "mboron"
+  },
+  {
+   "scan": 30,
+   "type": "N",
+   "year": 1755,
+   "months": "V–IX",
+   "page": "56–57",
+   "note": "od V 1755 běžný text místo tabulky",
+   "by": "mboron"
+  },
+  {
+   "scan": 31,
+   "type": "N",
+   "year": 1755,
+   "year_to": 1756,
+   "months": "IX 1755 – II 1756",
+   "page": "58–59",
+   "note": "vizitace 18. 11. 1755",
+   "by": "mboron"
+  },
+  {
+   "scan": 32,
+   "type": "N",
+   "year": 1756,
+   "months": "II–IX",
+   "page": "60–61",
+   "by": "mboron"
+  },
+  {
+   "scan": 103,
+   "type": "N",
+   "year": 1778,
+   "year_to": 1779,
+   "months": "XII–I",
+   "page": "202–203",
+   "note": "levá str. konec 1778 a vizitace 16. 3. 1779, pravá str. Anno 1779 leden",
+   "by": "mboron"
+  },
+  {
+   "scan": 104,
+   "type": "N",
+   "year": 1779,
+   "months": "II–III",
+   "page": "204–205",
+   "by": "mboron"
+  },
+  {
+   "scan": 105,
+   "type": "N",
+   "year": 1779,
+   "months": "III–V",
+   "page": "206–207",
+   "by": "mboron"
+  },
+  {
+   "scan": 106,
+   "type": "N",
+   "year": 1779,
+   "months": "V–VIII",
+   "page": "208–209",
+   "by": "mboron"
+  },
+  {
+   "scan": 107,
+   "type": "N",
+   "year": 1779,
+   "months": "VIII–XI",
+   "page": "210–211",
+   "by": "mboron"
+  },
+  {
+   "scan": 108,
+   "type": "N",
+   "year": 1779,
+   "months": "XI–XII",
+   "page": "212–213",
+   "note": "konec roku 1779, vizitace 15. 2. 1780; zbytek pravé strany prázdný",
+   "by": "mboron"
+  },
+  {
+   "scan": 109,
+   "type": "N",
+   "year": 1780,
+   "months": "I–III",
+   "page": "214–215",
+   "by": "mboron"
+  },
+  {
+   "scan": 110,
+   "type": "N",
+   "year": 1780,
+   "months": "IV–VII",
+   "page": "216–217",
+   "by": "mboron"
+  },
+  {
+   "scan": 113,
+   "type": "N",
+   "year": 1780,
+   "year_to": 1781,
+   "months": "XII–I",
+   "page": "222–223",
+   "note": "chronologicky za celou farnost; vizitace 5. 2. 1781",
+   "by": "mboron"
+  },
+  {
+   "scan": 122,
+   "type": "N",
+   "year": 1783,
+   "months": "I–II",
+   "page": "240–241",
+   "note": "chronologicky za celou farnost",
+   "by": "mboron"
+  },
+  {
+   "scan": 124,
+   "type": "N",
+   "year": 1783,
+   "months": "IV–IX",
+   "page": "244–245",
+   "note": "chronologicky za celou farnost",
+   "by": "mboron"
+  },
+  {
+   "scan": 126,
+   "type": "N",
+   "year": 1784,
+   "months": "I–IV",
+   "page": "248–249",
+   "note": "poslední snímek chronologické části",
+   "by": "mboron"
+  },
+  {
+   "scan": 127,
+   "type": "N",
+   "year": 1784,
+   "months": "V–XI",
+   "page": "250–251",
+   "place": "Bruzovice",
+   "note": "začátek oddílu Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 129,
+   "type": "N",
+   "year": 1785,
+   "year_to": 1786,
+   "months": "VII 1785 – II 1786",
+   "page": "254–255",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 131,
+   "type": "N",
+   "year": 1786,
+   "year_to": 1787,
+   "months": "IX–III",
+   "page": "258–259 (oddíl 9–10)",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 132,
+   "type": "N",
+   "year": 1787,
+   "months": "III–XI",
+   "page": "260–261 (oddíl 11–12)",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 133,
+   "type": "N",
+   "year": 1787,
+   "year_to": 1788,
+   "months": "XII–VII",
+   "page": "262–263 (oddíl 13–14)",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 134,
+   "type": "N",
+   "year": 1788,
+   "months": "VII–XI",
+   "page": "264–265 (oddíl 15–16)",
+   "place": "Bruzovice",
+   "note": "vizitace 7. 10. 1788",
+   "by": "mboron"
+  },
+  {
+   "scan": 136,
+   "type": "N",
+   "year": 1789,
+   "months": "VII–XI",
+   "page": "268–269",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 137,
+   "type": "N",
+   "year": 1789,
+   "year_to": 1790,
+   "months": "XII–XII",
+   "page": "270–271 (oddíl 21–22)",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 139,
+   "type": "N",
+   "year": 1791,
+   "months": "II–VI",
+   "page": "274–275",
+   "place": "Bruzovice",
+   "by": "mboron"
+  },
+  {
+   "scan": 140,
+   "type": "N",
+   "year": 1784,
+   "page": "277",
+   "place": "Sedliště",
+   "note": "vlevo konec oddílu Bruzovice VI–X 1791 (str. 276), vpravo začátek oddílu Sedliště 1784",
+   "by": "mboron"
+  },
+  {
+   "scan": 150,
+   "type": "N",
+   "year": 1790,
+   "year_to": 1791,
+   "months": "VIII–III",
+   "page": "296–297 (oddíl 47–48)",
+   "note": "jiný oddíl než Bruzovice (asi Sedliště), název obce na snímku není",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-27"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-11-28"
+  }
+ ]
+}

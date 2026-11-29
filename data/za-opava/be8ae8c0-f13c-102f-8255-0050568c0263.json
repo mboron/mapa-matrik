@@ -1,0 +1,48 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ae8c0-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ae8c0-f13c-102f-8255-0050568c0263",
+ "signature": "ET II 10",
+ "parish": "Bystřice (evangelická a. v.)",
+ "records": {
+  "Z": "1834–1855"
+ },
+ "scans": 170,
+ "order": "mixed",
+ "language": "němčina",
+ "district": "Frýdek-Místek",
+ "points": [
+  {
+   "scan": 79,
+   "type": "Z",
+   "year": 1848,
+   "months": "I–III",
+   "note": "v roce po obcích; sn. 71–74 = 1847",
+   "by": "mboron"
+  },
+  {
+   "scan": 107,
+   "type": "Z",
+   "year": 1851,
+   "months": "II–III",
+   "page": "105b–106",
+   "by": "mboron"
+  },
+  {
+   "scan": 134,
+   "type": "Z",
+   "year": 1853,
+   "months": "VIII",
+   "page": "132b–133",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

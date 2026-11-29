@@ -1,0 +1,88 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be89387c-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be89387c-f13c-102f-8255-0050568c0263",
+ "signature": "Ka V 11",
+ "parish": "Orlová",
+ "district": "Karviná",
+ "places": [
+  "Orlová",
+  "Lazy",
+  "Doubrava",
+  "Poruba"
+ ],
+ "place_codes": {
+  "Lazy": 413461,
+  "Doubrava": 31160,
+  "Poruba": 413488
+ },
+ "records": {
+  "Z": "1739–1823"
+ },
+ "scans": 123,
+ "order": "mixed",
+ "language": "latina, němčina",
+ "points": [
+  {
+   "scan": 60,
+   "type": "Z",
+   "year": 1789,
+   "year_to": 1790,
+   "page": "63",
+   "note": "vizitace 29. 9. 1789",
+   "by": "mboron"
+  },
+  {
+   "scan": 76,
+   "type": "Z",
+   "year": 1812,
+   "year_to": 1813,
+   "page": "39–40",
+   "note": "pravá strana do 12. 10. 1813",
+   "by": "mboron"
+  },
+  {
+   "scan": 77,
+   "type": "Z",
+   "year": 1813,
+   "year_to": 1815,
+   "months": "X–III",
+   "page": "41–42",
+   "by": "mboron"
+  },
+  {
+   "scan": 80,
+   "type": "Z",
+   "year": 1817,
+   "months": "I–II",
+   "by": "mboron"
+  },
+  {
+   "scan": 90,
+   "type": "Z",
+   "year": 1800,
+   "year_to": 1801,
+   "page": "12–13",
+   "note": "vizitace 6. 10. 1801; oddíl menší obce (název obce na snímku není)",
+   "by": "mboron"
+  },
+  {
+   "scan": 100,
+   "type": "Z",
+   "year": 1822,
+   "year_to": 1823,
+   "page": "21–22",
+   "place": "Lazy",
+   "note": "nadpis „Sterb-Register der Gemeinde Lazy“",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-17"
+  }
+ ]
+}

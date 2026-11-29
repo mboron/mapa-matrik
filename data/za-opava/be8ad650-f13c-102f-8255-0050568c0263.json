@@ -105,12 +105,32 @@
    "year": 1841,
    "letters": "M",
    "by": "mboron"
+  },
+  {
+   "scan": 71,
+   "type": "iN",
+   "year": 1842,
+   "year_to": 1843,
+   "letters": "T–Z (1842), A–J (1843)",
+   "by": "mboron"
+  },
+  {
+   "scan": 94,
+   "type": "iN",
+   "year": 1849,
+   "year_to": 1850,
+   "letters": "T–Z (1849), A–F (1850)",
+   "by": "mboron"
   }
  ],
  "sources": [
   {
    "by": "mboron",
    "date": "2026-11-17"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-11-24"
   }
  ]
 }

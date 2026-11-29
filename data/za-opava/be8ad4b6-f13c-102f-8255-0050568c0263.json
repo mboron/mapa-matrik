@@ -1,0 +1,53 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ad4b6-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ad4b6-f13c-102f-8255-0050568c0263",
+ "signature": "ET I 4",
+ "parish": "Dolní Bludovice (ev. a. v.)",
+ "district": "Karviná",
+ "places": [
+  "Dolní Bludovice",
+  "Horní Bludovice",
+  "Dolní Suchá",
+  "Dolní Těrlicko",
+  "Albrechtice",
+  "Datyně",
+  "Lazy",
+  "Orlová",
+  "Šumbark",
+  "Životice"
+ ],
+ "place_codes": {
+  "Horní Bludovice": 42404,
+  "Dolní Suchá": 37770,
+  "Dolní Těrlicko": 166600,
+  "Albrechtice": 124,
+  "Lazy": 413461,
+  "Šumbark": 37737,
+  "Životice": 37681
+ },
+ "records": {
+  "N": "1839–1851"
+ },
+ "scans": 263,
+ "order": "chronological",
+ "points": [
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1849,
+   "months": "VII",
+   "page": "fol. 218",
+   "note": "snímek = fol. − 1",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-24"
+  }
+ ]
+}

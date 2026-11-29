@@ -60,6 +60,13 @@
    "by": "mboron"
   },
   {
+   "scan": 36,
+   "type": "N",
+   "year": 1789,
+   "months": "VI–VII",
+   "by": "mboron"
+  },
+  {
    "scan": 39,
    "type": "N",
    "year": 1789,
@@ -80,6 +87,22 @@
    "by": "mboron"
   },
   {
+   "scan": 82,
+   "type": "N",
+   "year": 1793,
+   "months": "V–VII",
+   "by": "mboron"
+  },
+  {
+   "scan": 85,
+   "type": "N",
+   "year": 1793,
+   "year_to": 1794,
+   "months": "XII–I",
+   "page": "145–146",
+   "by": "mboron"
+  },
+  {
    "scan": 133,
    "type": "N",
    "year": 1800,
@@ -97,6 +120,10 @@
   {
    "by": "mboron",
    "date": "2026-11-17"
+  },
+  {
+   "by": "mboron",
+   "date": "2026-11-24"
   }
  ]
 }

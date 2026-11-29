@@ -1,0 +1,106 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Ustron_ASC_Ewangelickie_sluby_1833_1858",
+ "url": "https://www.dropbox.com/scl/fo/k173pxqugzdn67q2hznp3/AA6LwLKsoNqEAFELysP9b0I/Ustron_ASC_Ewangelickie_sluby_1833_1858?rlkey=jzwyfp0kubbk2sc7mjs8iyivx",
+ "signature": "ASC Ustroń ev. śluby 1833–1858 (duplikát)",
+ "parish": "Ustroń (ev. a. v.)",
+ "district": "powiat cieszyński (PL)",
+ "places": [
+  "Ustroń",
+  "Lipowiec",
+  "Nierodzim",
+  "Hermanice",
+  "Brenna",
+  "Cisownica",
+  "Górki"
+ ],
+ "records": {
+  "O": "1833–1858"
+ },
+ "scans": 70,
+ "order": "chronological",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 30,
+   "type": "O",
+   "year": 1845,
+   "months": "VI–X",
+   "page": "fol. 29",
+   "by": "mboron"
+  },
+  {
+   "scan": 33,
+   "type": "O",
+   "year": 1846,
+   "year_to": 1847,
+   "months": "X–I",
+   "page": "fol. 32",
+   "note": "začátek roku 1847 vpravo dole",
+   "by": "mboron"
+  },
+  {
+   "scan": 39,
+   "type": "O",
+   "year": 1848,
+   "year_to": 1849,
+   "months": "XI–II",
+   "page": "fol. 37",
+   "note": "začátek roku 1849; sn. 37 a 38 jsou tatáž dvoustrana fol. 36",
+   "by": "mboron"
+  },
+  {
+   "scan": 43,
+   "type": "O",
+   "year": 1849,
+   "year_to": 1850,
+   "months": "X–I",
+   "page": "fol. 41",
+   "note": "začátek roku 1850 vpravo dole",
+   "by": "mboron"
+  },
+  {
+   "scan": 51,
+   "type": "O",
+   "year": 1850,
+   "year_to": 1851,
+   "months": "XI–V",
+   "page": "fol. 49",
+   "note": "začátek roku 1851",
+   "by": "mboron"
+  },
+  {
+   "scan": 54,
+   "type": "O",
+   "year": 1851,
+   "year_to": 1852,
+   "page": "fol. 52",
+   "by": "mboron"
+  },
+  {
+   "scan": 59,
+   "type": "O",
+   "year": 1856,
+   "year_to": 1857,
+   "months": "X 1856 – II 1857",
+   "page": "fol. 57",
+   "by": "mboron"
+  },
+  {
+   "scan": 67,
+   "type": "O",
+   "year": 1858,
+   "months": "XI",
+   "note": "konec svazku (sn. 68 polské doplňky, 69 deska)",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

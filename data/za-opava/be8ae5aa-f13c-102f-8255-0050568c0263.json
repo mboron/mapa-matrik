@@ -1,0 +1,87 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be8ae5aa-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be8ae5aa-f13c-102f-8255-0050568c0263",
+ "signature": "ET II 4",
+ "parish": "Bystřice (evangelická a. v.)",
+ "records": {
+  "N": "1812–1835",
+  "iN": "1812–1835"
+ },
+ "places": [
+  "Bystřice",
+  "Hrádek",
+  "Košařiska",
+  "Líštná",
+  "Lyžbice",
+  "Návsí",
+  "Nebory",
+  "Nýdek",
+  "Oldřichovice",
+  "Písek",
+  "Tyra",
+  "Vendryně"
+ ],
+ "place_codes": {
+  "Bystřice": 16926,
+  "Hrádek": 47350,
+  "Košařiska": 70700,
+  "Lyžbice": 413267,
+  "Návsí": 56341,
+  "Nebory": 101796,
+  "Nýdek": 108189,
+  "Oldřichovice": 110035,
+  "Písek": 120944,
+  "Tyra": 172448,
+  "Vendryně": 180017
+ },
+ "scans": 245,
+ "order": "chronological",
+ "language": "němčina",
+ "district": "Frýdek-Místek",
+ "points": [
+  {
+   "scan": 217,
+   "type": "N",
+   "year": 1834,
+   "months": "X–XI",
+   "page": "218–219",
+   "by": "mboron"
+  },
+  {
+   "scan": 219,
+   "type": "N",
+   "year": 1834,
+   "year_to": 1835,
+   "months": "XII–I",
+   "page": "220–221",
+   "note": "začátek roku 1835 vpravo",
+   "by": "mboron"
+  },
+  {
+   "scan": 222,
+   "type": "N",
+   "year": 1835,
+   "months": "III–V",
+   "page": "223–224",
+   "by": "mboron"
+  },
+  {
+   "scan": 245,
+   "type": "iN",
+   "year": 1812,
+   "year_to": 1835,
+   "letters": "M–O",
+   "note": "rejstřík končí písmenem O, R–Z ve svazku není",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}

@@ -1,0 +1,216 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c7fc-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c7fc-f13c-102f-8255-0050568c0263",
+ "signature": "Fr III 8",
+ "parish": "Bruzovice (řkat.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bruzovice",
+  "Kaňovice",
+  "Nové Dvory",
+  "Pazderna",
+  "Sedliště",
+  "Žermanice"
+ ],
+ "place_codes": {
+  "Bruzovice": 13391,
+  "Kaňovice": 63053,
+  "Pazderna": 118605,
+  "Sedliště": 146986,
+  "Žermanice": 196517
+ },
+ "records": {
+  "Z": "1740–1822"
+ },
+ "scans": 169,
+ "order": "chronological",
+ "language": "latina",
+ "points": [
+  {
+   "scan": 18,
+   "type": "Z",
+   "year": 1754,
+   "year_to": 1755,
+   "months": "III 1754 – III 1755",
+   "page": "16–17",
+   "note": "chronologicky za celou farnost, asi 1 snímek na rok",
+   "by": "mboron"
+  },
+  {
+   "scan": 19,
+   "type": "Z",
+   "year": 1755,
+   "year_to": 1756,
+   "months": "III 1755 – III 1756",
+   "page": "17–18",
+   "note": "vizitace 18. 11. 1755",
+   "by": "mboron"
+  },
+  {
+   "scan": 20,
+   "type": "Z",
+   "year": 1756,
+   "year_to": 1757,
+   "months": "III 1756 – I 1757",
+   "page": "18–19",
+   "by": "mboron"
+  },
+  {
+   "scan": 21,
+   "type": "Z",
+   "year": 1757,
+   "year_to": 1758,
+   "months": "II 1757 – I 1758",
+   "page": "19–20",
+   "by": "mboron"
+  },
+  {
+   "scan": 22,
+   "type": "Z",
+   "year": 1758,
+   "months": "II–XI",
+   "page": "21",
+   "by": "mboron"
+  },
+  {
+   "scan": 23,
+   "type": "Z",
+   "year": 1758,
+   "year_to": 1759,
+   "months": "XI 1758 – V 1759",
+   "page": "22–23",
+   "by": "mboron"
+  },
+  {
+   "scan": 24,
+   "type": "Z",
+   "year": 1759,
+   "months": "V–IX",
+   "page": "22–23",
+   "by": "mboron"
+  },
+  {
+   "scan": 25,
+   "type": "Z",
+   "year": 1759,
+   "year_to": 1760,
+   "months": "IX 1759 – VIII 1760",
+   "page": "23–24",
+   "by": "mboron"
+  },
+  {
+   "scan": 26,
+   "type": "Z",
+   "year": 1760,
+   "year_to": 1762,
+   "months": "IX 1760 – II 1762",
+   "page": "24–25",
+   "by": "mboron"
+  },
+  {
+   "scan": 27,
+   "type": "Z",
+   "year": 1762,
+   "months": "II–XII",
+   "page": "25–26",
+   "by": "mboron"
+  },
+  {
+   "scan": 28,
+   "type": "Z",
+   "year": 1762,
+   "year_to": 1763,
+   "months": "XII 1762 – X 1763",
+   "page": "26–27",
+   "by": "mboron"
+  },
+  {
+   "scan": 29,
+   "type": "Z",
+   "year": 1763,
+   "year_to": 1764,
+   "months": "XI 1763 – VIII 1764",
+   "page": "27–28",
+   "by": "mboron"
+  },
+  {
+   "scan": 30,
+   "type": "Z",
+   "year": 1764,
+   "year_to": 1765,
+   "months": "IX 1764 – V 1765",
+   "page": "28–29",
+   "by": "mboron"
+  },
+  {
+   "scan": 31,
+   "type": "Z",
+   "year": 1765,
+   "year_to": 1766,
+   "months": "V 1765 – IV 1766",
+   "page": "29–30",
+   "by": "mboron"
+  },
+  {
+   "scan": 32,
+   "type": "Z",
+   "year": 1766,
+   "year_to": 1767,
+   "months": "IV 1766 – II 1767",
+   "page": "30–31",
+   "by": "mboron"
+  },
+  {
+   "scan": 33,
+   "type": "Z",
+   "year": 1767,
+   "months": "II–VII",
+   "page": "31–32",
+   "by": "mboron"
+  },
+  {
+   "scan": 34,
+   "type": "Z",
+   "year": 1767,
+   "year_to": 1768,
+   "months": "VII 1767 – III 1768",
+   "page": "32–33",
+   "by": "mboron"
+  },
+  {
+   "scan": 35,
+   "type": "Z",
+   "year": 1768,
+   "year_to": 1769,
+   "months": "IV 1768 – I 1769",
+   "page": "33–34",
+   "by": "mboron"
+  },
+  {
+   "scan": 36,
+   "type": "Z",
+   "year": 1769,
+   "year_to": 1770,
+   "months": "II 1769 – II 1770",
+   "page": "34–35",
+   "by": "mboron"
+  },
+  {
+   "scan": 37,
+   "type": "Z",
+   "year": 1770,
+   "months": "II–IX",
+   "page": "35–36",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-28"
+  }
+ ]
+}

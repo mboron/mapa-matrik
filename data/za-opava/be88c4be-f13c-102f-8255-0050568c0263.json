@@ -1,0 +1,256 @@
+{
+ "schema": 1,
+ "archive": "za-opava",
+ "portal": "digi-archives",
+ "portal_id": "be88c4be-f13c-102f-8255-0050568c0263",
+ "url": "https://digi.archives.cz/da/permalink?xid=be88c4be-f13c-102f-8255-0050568c0263",
+ "signature": "Fr III 2",
+ "parish": "Bruzovice (řkat.)",
+ "district": "Frýdek-Místek",
+ "places": [
+  "Bruzovice",
+  "Kaňovice",
+  "Pazderna",
+  "Sedliště",
+  "Žermanice"
+ ],
+ "place_codes": {
+  "Bruzovice": 13391,
+  "Kaňovice": 63053,
+  "Pazderna": 118605,
+  "Sedliště": 146986,
+  "Žermanice": 196517
+ },
+ "records": {
+  "N": "1665–1738",
+  "Z": "1665–1739",
+  "O": "1666–1743"
+ },
+ "scans": 262,
+ "order": "mixed",
+ "language": "latina",
+ "points": [
+  {
+   "scan": 49,
+   "type": "N",
+   "year": 1686,
+   "year_to": 1687,
+   "months": "IV 1686 – I 1687",
+   "page": "91–92",
+   "note": "křestní část, tabulka",
+   "by": "mboron"
+  },
+  {
+   "scan": 58,
+   "type": "N",
+   "year": 1692,
+   "year_to": 1693,
+   "months": "VIII 1692 – III 1693",
+   "page": "109–110",
+   "by": "mboron"
+  },
+  {
+   "scan": 59,
+   "type": "N",
+   "year": 1693,
+   "year_to": 1694,
+   "months": "III 1693 – I 1694",
+   "page": "111–112",
+   "by": "mboron"
+  },
+  {
+   "scan": 60,
+   "type": "N",
+   "year": 1694,
+   "year_to": 1695,
+   "months": "I 1694 – I 1695",
+   "page": "113–114",
+   "by": "mboron"
+  },
+  {
+   "scan": 61,
+   "type": "N",
+   "year": 1695,
+   "months": "I–IX",
+   "page": "115–116",
+   "by": "mboron"
+  },
+  {
+   "scan": 62,
+   "type": "N",
+   "year": 1695,
+   "year_to": 1696,
+   "months": "X 1695 – V 1696",
+   "page": "117–118",
+   "by": "mboron"
+  },
+  {
+   "scan": 63,
+   "type": "N",
+   "year": 1696,
+   "year_to": 1697,
+   "months": "VI 1696 – IV 1697",
+   "page": "119–120",
+   "by": "mboron"
+  },
+  {
+   "scan": 120,
+   "type": "N",
+   "year": 1733,
+   "months": "X–XI",
+   "page": "233–234",
+   "note": "křestní část (tabulka); vizitace 21. 10. 1733",
+   "by": "mboron"
+  },
+  {
+   "scan": 149,
+   "type": "O",
+   "year": 1694,
+   "year_to": 1697,
+   "months": "VII 1694 – X 1697",
+   "page": "290–291",
+   "note": "oddací část, málo zápisů",
+   "by": "mboron"
+  },
+  {
+   "scan": 150,
+   "type": "O",
+   "year": 1697,
+   "year_to": 1699,
+   "months": "XI 1697 – II 1699",
+   "page": "152–153",
+   "note": "oddací část, latinsky",
+   "by": "mboron"
+  },
+  {
+   "scan": 166,
+   "type": "O",
+   "year": 1727,
+   "year_to": 1728,
+   "months": "X 1727 – V 1728",
+   "page": "324–325",
+   "by": "mboron"
+  },
+  {
+   "scan": 167,
+   "type": "O",
+   "year": 1728,
+   "months": "VI–XI",
+   "page": "326–327",
+   "by": "mboron"
+  },
+  {
+   "scan": 168,
+   "type": "O",
+   "year": 1728,
+   "year_to": 1729,
+   "months": "XI 1728 – VIII 1729",
+   "page": "328–329",
+   "by": "mboron"
+  },
+  {
+   "scan": 169,
+   "type": "O",
+   "year": 1729,
+   "year_to": 1730,
+   "months": "X 1729 – IX 1730",
+   "page": "330–331",
+   "by": "mboron"
+  },
+  {
+   "scan": 170,
+   "type": "O",
+   "year": 1730,
+   "year_to": 1731,
+   "months": "X 1730 – V 1731",
+   "page": "332–333",
+   "by": "mboron"
+  },
+  {
+   "scan": 175,
+   "type": "O",
+   "year": 1735,
+   "year_to": 1736,
+   "months": "VI 1735 – II 1736",
+   "page": "342–343",
+   "by": "mboron"
+  },
+  {
+   "scan": 176,
+   "type": "O",
+   "year": 1736,
+   "year_to": 1737,
+   "months": "II 1736 – II 1737",
+   "page": "344–345",
+   "by": "mboron"
+  },
+  {
+   "scan": 177,
+   "type": "O",
+   "year": 1737,
+   "months": "VI–XI",
+   "page": "346–347",
+   "by": "mboron"
+  },
+  {
+   "scan": 178,
+   "type": "O",
+   "year": 1738,
+   "months": "I–VII",
+   "page": "348–349",
+   "by": "mboron"
+  },
+  {
+   "scan": 179,
+   "type": "O",
+   "year": 1738,
+   "year_to": 1739,
+   "months": "VII 1738 – I 1739",
+   "page": "350–351",
+   "by": "mboron"
+  },
+  {
+   "scan": 180,
+   "type": "O",
+   "year": 1739,
+   "year_to": 1740,
+   "months": "I 1739 – V 1740",
+   "page": "352–353",
+   "by": "mboron"
+  },
+  {
+   "scan": 200,
+   "type": "Z",
+   "year": 1681,
+   "year_to": 1683,
+   "months": "IV 1681 – III 1683",
+   "page": "201–202",
+   "note": "úmrtní část",
+   "by": "mboron"
+  },
+  {
+   "scan": 207,
+   "type": "Z",
+   "year": 1693,
+   "year_to": 1695,
+   "months": "XI 1693 – I 1695",
+   "page": "406–407",
+   "by": "mboron"
+  },
+  {
+   "scan": 208,
+   "type": "Z",
+   "year": 1695,
+   "year_to": 1697,
+   "months": "I 1695 – I 1697",
+   "page": "408–409",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-28"
+  }
+ ]
+}

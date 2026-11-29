@@ -1,0 +1,52 @@
+{
+ "schema": 1,
+ "archive": "ap-katowice-cieszyn",
+ "portal": "siliusradicum",
+ "portal_id": "Goleszow_ev_Chrzty_1890-1898",
+ "url": "https://www.dropbox.com/scl/fo/v7gw9uqwnmkzencfr50r1/ABwUdocZn9oqhhG3z2R-EhA?rlkey=ojdkpm1kwvzovbnayymcqrout",
+ "signature": "14/462/0/1 (ASC Goleszów ev. chrzty 1890–1898)",
+ "parish": "Goleszów (ev. a. v.)",
+ "district": "powiat cieszyński (PL)",
+ "places": [
+  "Goleszów",
+  "Godziszów",
+  "Kozakowice",
+  "Bażanowice",
+  "Kisielów",
+  "Łączka",
+  "Iskrzyczyn",
+  "Leszna Górna",
+  "Bladnice"
+ ],
+ "records": {
+  "N": "1890–1898"
+ },
+ "scans": 147,
+ "order": "chronological",
+ "language": "němčina",
+ "points": [
+  {
+   "scan": 10,
+   "type": "N",
+   "year": 1890,
+   "months": "V–VI",
+   "page": "fol. 109",
+   "by": "mboron"
+  },
+  {
+   "scan": 14,
+   "type": "N",
+   "year": 1890,
+   "months": "IX–X",
+   "page": "fol. 113",
+   "note": "asi 16 snímků na rok",
+   "by": "mboron"
+  }
+ ],
+ "sources": [
+  {
+   "by": "mboron",
+   "date": "2026-11-29"
+  }
+ ]
+}
